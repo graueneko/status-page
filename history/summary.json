@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/graueneko.com.ico",
     "slug": "grau-neko-com",
     "status": "up",
-    "uptime": "22.26%",
+    "uptime": "22.32%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.56%",
-    "uptimeYear": "10.86%",
-    "time": 309,
-    "timeDay": 370,
-    "timeWeek": 328,
-    "timeMonth": 310,
-    "timeYear": 309,
+    "uptimeYear": "11.13%",
+    "time": 306,
+    "timeDay": 190,
+    "timeWeek": 293,
+    "timeMonth": 306,
+    "timeYear": 306,
     "dailyMinutesDown": {
       "2026-11-20": 635,
       "2026-11-19": 1440,
@@ -340,7 +340,6 @@
       "2026-01-03": 1440,
       "2026-01-02": 1440,
       "2026-01-01": 1440,
-      "2025-12-31": 1440,
       "2026-12-23": 178,
       "2026-12-22": 14
     }
@@ -351,10 +350,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/rrss.gneko.app.ico",
     "slug": "fresh-rss",
     "status": "down",
-    "uptime": "37.04%",
+    "uptime": "37.02%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "1.38%",
+    "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 0,
     "timeDay": 0,
@@ -362,7 +361,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 288,
+      "2026-12-31": 293,
+      "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -725,8 +725,7 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
-      "2025-12-31": 1440
+      "2026-01-01": 1440
     }
   },
   {
@@ -735,10 +734,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/rsshub.gneko.app.ico",
     "slug": "rss-hub",
     "status": "down",
-    "uptime": "37.05%",
+    "uptime": "37.02%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "1.38%",
+    "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 0,
     "timeDay": 0,
@@ -746,7 +745,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 288,
+      "2026-12-31": 293,
+      "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -1109,8 +1109,7 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
-      "2025-12-31": 1440
+      "2026-01-01": 1440
     }
   },
   {
@@ -1119,10 +1118,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/bark.gneko.app.ico",
     "slug": "bark",
     "status": "down",
-    "uptime": "37.05%",
+    "uptime": "37.02%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "1.38%",
+    "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 0,
     "timeDay": 0,
@@ -1130,7 +1129,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 288,
+      "2026-12-31": 293,
+      "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -1493,8 +1493,7 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
-      "2025-12-31": 1440
+      "2026-01-01": 1440
     }
   },
   {
@@ -1503,10 +1502,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "chat-gpt",
     "status": "down",
-    "uptime": "31.36%",
+    "uptime": "31.33%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "1.38%",
+    "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 0,
     "timeDay": 0,
@@ -1514,7 +1513,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 288,
+      "2026-12-31": 293,
+      "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -1877,8 +1877,7 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
-      "2025-12-31": 1440
+      "2026-01-01": 1440
     }
   }
 ]
